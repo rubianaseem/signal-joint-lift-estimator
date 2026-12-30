@@ -1,3 +1,5 @@
+This project now lives in [signal-to-action-router](https://github.com/rubianaseem/signal-to-action-router/tree/main/03-signal-joint-lift-estimator). This repository is archived and kept for history.
+
 # signal-joint-lift-estimator
 
 **When signals arrive together, measuring each one on its own gives the passenger credit for the driver. This repo measures them together, gives each segment its own attribution window, and still lets a human sign off every change.**
